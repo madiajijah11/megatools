@@ -5,7 +5,8 @@ import { fileURLToPath } from "node:url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://megatools-tau.vercel.app").replace(/\/+$/, "");
+const rawSiteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://megatools-tau.vercel.app").trim().replace(/\/+$/, "");
+const SITE_URL = /^https?:\/\//i.test(rawSiteUrl) ? rawSiteUrl : `https://${rawSiteUrl}`;
 const HOST = new URL(SITE_URL).host;
 const KEY = "1afe9733d34744e3ae2d9111d38393d1";
 const KEY_LOCATION = `${SITE_URL}/${KEY}.txt`;
