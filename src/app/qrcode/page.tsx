@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import QRClient from "./QRClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "QR Code Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "QR Code Generator",
-  url: "https://megatools-tau.vercel.app/qrcode",
+  url: `${SITE_URL}/qrcode`,
   description: "Generate QR codes from text, URLs, or any data. Download as PNG instantly.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

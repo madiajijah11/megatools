@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of Service — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Terms of Service — MegaTools",
     description: "Terms and conditions for using MegaTools.",
-    url: "https://megatools-tau.vercel.app/terms",
+    url: `${SITE_URL}/terms`,
   },
 };
 
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "MegaTools Terms of Service",
-  url: "https://megatools-tau.vercel.app/terms",
+  url: `${SITE_URL}/terms`,
   description: "Terms and conditions for using MegaTools browser-based utilities.",
 };
 
@@ -54,7 +55,7 @@ export default function TermsPage() {
             1. Agreement to Terms
           </h2>
           <p className="text-text-secondary leading-relaxed font-sans text-sm">
-            By accessing or using MegaTools (<span className="font-mono text-accent">megatools-tau.vercel.app</span>), you agree to be bound by these Terms of Service. If you do not agree with any part of these terms, you should discontinue use of the site.
+            By accessing or using MegaTools (<span className="font-mono text-accent">{SITE_URL.replace(/^https?:\/\//, "")}</span>), you agree to be bound by these Terms of Service. If you do not agree with any part of these terms, you should discontinue use of the site.
           </p>
         </div>
 

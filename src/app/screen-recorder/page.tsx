@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ScreenRecorderClient from "./ScreenRecorderClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Screen & Audio Recorder — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Screen & Audio Recorder",
-  url: "https://megatools-tau.vercel.app/screen-recorder",
+  url: `${SITE_URL}/screen-recorder`,
   description: "Record your screen, browser tab, or app window with microphone audio. 100% private, zero uploads.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

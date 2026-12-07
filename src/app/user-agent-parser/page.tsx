@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import UserAgentParserClient from "./UserAgentParserClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "User-Agent String Parser & Client Hints Inspector — MegaTools",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     title: "User-Agent String Parser & Client Hints Inspector — MegaTools",
     description:
       "Inspect browser engine, OS architecture, device model, and bot crawler identity from any User-Agent string.",
-    url: "https://megatools-tau.vercel.app/user-agent-parser",
+    url: `${SITE_URL}/user-agent-parser`,
     type: "website",
   },
 };
@@ -31,7 +32,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "User-Agent String Parser & Client Hints Inspector",
-  url: "https://megatools-tau.vercel.app/user-agent-parser",
+  url: `${SITE_URL}/user-agent-parser`,
   description: "Parse User-Agent strings to detect browser versions, OS architecture, device models, and AI search crawler bots.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

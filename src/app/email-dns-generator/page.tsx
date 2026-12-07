@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import EmailDnsGeneratorClient from "./EmailDnsGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "SPF, DKIM & DMARC DNS Record Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SPF, DKIM & DMARC DNS Record Generator",
-  url: "https://megatools-tau.vercel.app/email-dns-generator",
+  url: `${SITE_URL}/email-dns-generator`,
   description: "Generate compliant DNS TXT records for SPF, DKIM, and DMARC email authentication and anti-spoofing.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

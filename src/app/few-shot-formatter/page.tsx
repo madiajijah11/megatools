@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FewShotFormatterClient from "./FewShotFormatterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Few-Shot Prompt & Fine-Tuning Dataset Formatter — MegaTools",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     title: "Few-Shot Prompt & Fine-Tuning Dataset Formatter — MegaTools",
     description:
       "Transform raw prompt examples into production-ready OpenAI JSONL, Anthropic XML, and ChatML formats client-side.",
-    url: "https://megatools-tau.vercel.app/few-shot-formatter",
+    url: `${SITE_URL}/few-shot-formatter`,
     type: "website",
   },
 };
@@ -32,7 +33,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Few-Shot Prompt & Fine-Tuning Dataset Formatter",
-  url: "https://megatools-tau.vercel.app/few-shot-formatter",
+  url: `${SITE_URL}/few-shot-formatter`,
   description: "Construct, validate, and convert few-shot prompt examples into OpenAI JSONL, Anthropic XML, ChatML, and Llama 3 templates.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

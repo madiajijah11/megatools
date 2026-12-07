@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import KeycodeTesterClient from "./KeycodeTesterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Keyboard Event & KeyCode Tester — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Keyboard Event & KeyCode Tester",
-  url: "https://megatools-tau.vercel.app/keycode-tester",
+  url: `${SITE_URL}/keycode-tester`,
   description: "Interactive keyboard event inspector. Inspect event.key, code, legacy keyCode, and modifiers live.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

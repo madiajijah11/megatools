@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import OgPreviewerClient from "./OgPreviewerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "OpenGraph & Social Meta Tag Previewer — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "OpenGraph & Social Meta Tag Previewer",
-  url: "https://megatools-tau.vercel.app/og-previewer",
+  url: `${SITE_URL}/og-previewer`,
   description: "Preview social share cards for Google, Twitter/X, Discord, Facebook, and generate HTML & Next.js metadata tags.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

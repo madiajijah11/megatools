@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AesCryptoClient from "./AesCryptoClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "AES Encrypt/Decrypt — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "AES Encrypt/Decrypt",
-  url: "https://megatools-tau.vercel.app/aes-crypto",
+  url: `${SITE_URL}/aes-crypto`,
   description: "Encrypt or decrypt text with a passphrase using AES-GCM. Keys never leave your device.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

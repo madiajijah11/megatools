@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import RegexTesterClient from "./RegexTesterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Regex Tester — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Regex Tester",
-  url: "https://megatools-tau.vercel.app/regex-tester",
+  url: `${SITE_URL}/regex-tester`,
   description: "Test regular expressions live with match highlighting and capture groups.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

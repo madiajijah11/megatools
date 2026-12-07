@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import BcryptGeneratorClient from "./BcryptGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Bcrypt Hash Generator & Verifier — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Bcrypt Hash Generator & Verifier",
-  url: "https://megatools-tau.vercel.app/bcrypt-generator",
+  url: `${SITE_URL}/bcrypt-generator`,
   description: "Generate secure Bcrypt password hashes ($2b$) and verify plaintext passwords against existing hashes.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

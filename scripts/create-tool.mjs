@@ -46,6 +46,7 @@ fs.mkdirSync(targetDir, { recursive: true });
 
 // 1. Generate page.tsx
 const pageContent = `import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 import ${pascalName}Client from "./${pascalName}Client";
 
 export const metadata: Metadata = {
@@ -58,7 +59,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "${title} — MegaTools",
     description: "Free client-side ${title.toLowerCase()} tool.",
-    url: "https://megatools-tau.vercel.app/${slug}",
+    url: SITE_URL + "/${slug}",
     type: "website",
   },
 };

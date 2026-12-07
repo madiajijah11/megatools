@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PasswordClient from "./PasswordClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Password Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Password Generator",
-  url: "https://megatools-tau.vercel.app/password-generator",
+  url: `${SITE_URL}/password-generator`,
   description: "Create strong, random passwords with custom length and character sets.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

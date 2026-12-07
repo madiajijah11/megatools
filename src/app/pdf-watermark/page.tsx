@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PdfWatermarkClient from "./PdfWatermarkClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "PDF Watermark & Stamp Studio — MegaTools",
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "PDF Watermark & Stamp Studio",
-  url: "https://megatools-tau.vercel.app/pdf-watermark",
+  url: `${SITE_URL}/pdf-watermark`,
   description: "Stamp diagonal or centered watermarks (",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

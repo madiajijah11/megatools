@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import DockerComposeConverterClient from "./DockerComposeConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Docker Run to Docker Compose Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Docker Run to Docker Compose Converter",
-  url: "https://megatools-tau.vercel.app/docker-compose-converter",
+  url: `${SITE_URL}/docker-compose-converter`,
   description: "Convert docker run CLI commands into clean, production-ready docker-compose.yml configuration files.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

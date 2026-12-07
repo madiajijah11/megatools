@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CspBuilderClient from "./CspBuilderClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Content Security Policy (CSP) Builder & Analyzer — MegaTools",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     title: "Content Security Policy (CSP) Builder & Analyzer — MegaTools",
     description:
       "Generate hardened Content-Security-Policy headers for Nginx, Vercel, and Next.js with zero server leakage.",
-    url: "https://megatools-tau.vercel.app/csp-builder",
+    url: `${SITE_URL}/csp-builder`,
     type: "website",
   },
 };
@@ -32,7 +33,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Content Security Policy (CSP) Builder & Analyzer",
-  url: "https://megatools-tau.vercel.app/csp-builder",
+  url: `${SITE_URL}/csp-builder`,
   description: "Construct, analyze, and test hardened Content Security Policy (CSP) headers with cryptographic nonces and security audit.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

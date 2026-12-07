@@ -5,9 +5,10 @@ import { fileURLToPath } from "node:url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const HOST = "megatools-tau.vercel.app";
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://megatools-tau.vercel.app").replace(/\/+$/, "");
+const HOST = new URL(SITE_URL).host;
 const KEY = "1afe9733d34744e3ae2d9111d38393d1";
-const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
+const KEY_LOCATION = `${SITE_URL}/${KEY}.txt`;
 
 // Read tool hrefs from tool-data.ts
 const toolDataPath = path.resolve(__dirname, "../src/lib/tool-data.ts");
@@ -16,7 +17,7 @@ const hrefMatches = [...toolDataContent.matchAll(/href:\s*"([^"]+)"/g)].map((m) 
 
 const staticPages = ["", "/about", "/changelog", "/privacy", "/terms"];
 const allPaths = Array.from(new Set([...staticPages, ...hrefMatches]));
-const urlList = allPaths.map((p) => `https://${HOST}${p}`);
+const urlList = allPaths.map((p) => `${SITE_URL}${p}`);
 
 console.log(`[IndexNow] Submitting ${urlList.length} URLs for host: ${HOST}...`);
 

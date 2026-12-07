@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import MarkdownTableClient from "./MarkdownTableClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Markdown Table Generator & Editor — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Markdown Table Generator & Editor",
-  url: "https://megatools-tau.vercel.app/markdown-table",
+  url: `${SITE_URL}/markdown-table`,
   description: "Interactive visual matrix table editor for generating Markdown, HTML, and LaTeX tables in real-time.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

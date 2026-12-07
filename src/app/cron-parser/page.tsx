@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CronParserClient from "./CronParserClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Cron Expression Generator & Parser — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Cron Expression Generator & Parser",
-  url: "https://megatools-tau.vercel.app/cron-parser",
+  url: `${SITE_URL}/cron-parser`,
   description: "Parse and explain crontab schedules in plain English and calculate upcoming execution dates.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

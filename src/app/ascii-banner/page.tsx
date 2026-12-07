@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AsciiBannerClient from "./AsciiBannerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "ASCII Art & Terminal Banner Generator (FIGlet & Image Art) — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ASCII Art & Terminal Banner Generator — MegaTools",
     description: "Generate ASCII text banners and terminal art client-side.",
-    url: "https://megatools-tau.vercel.app/ascii-banner",
+    url: `${SITE_URL}/ascii-banner`,
     type: "website",
   },
 };
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "ASCII Art & Banner Generator",
-  url: "https://megatools-tau.vercel.app/ascii-banner",
+  url: `${SITE_URL}/ascii-banner`,
   description: "Convert text and images to ASCII art banners with FIGlet fonts in browser.",
   applicationCategory: "MultimediaApplication",
   operatingSystem: "Any",

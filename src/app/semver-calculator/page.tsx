@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SemverCalculatorClient from "./SemverCalculatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Semantic Versioning Calculator & Range Tester — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Semantic Versioning Calculator & Range Tester — MegaTools",
     description: "Interactive SemVer 2.0 calculator, version bumper, and dependency range evaluator.",
-    url: "https://megatools-tau.vercel.app/semver-calculator",
+    url: `${SITE_URL}/semver-calculator`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Semantic Versioning Calculator & Range Tester",
-  url: "https://megatools-tau.vercel.app/semver-calculator",
+  url: `${SITE_URL}/semver-calculator`,
   description: "Evaluate SemVer 2.0 ranges, simulate Major/Minor/Patch bumps, and sort multi-version releases in browser RAM.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

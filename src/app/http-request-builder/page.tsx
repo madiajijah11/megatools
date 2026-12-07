@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HttpRequestBuilderClient from "./HttpRequestBuilderClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HTTP Request Builder — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "HTTP Request Builder — MegaTools",
     description: "Free client-side http request builder tool.",
-    url: "https://megatools-tau.vercel.app/http-request-builder",
+    url: `${SITE_URL}/http-request-builder`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HTTP Request Builder",
-  url: "https://megatools-tau.vercel.app/http-request-builder",
+  url: `${SITE_URL}/http-request-builder`,
   description: "Build one HTTP request and export it as cURL, fetch, Axios, or Python requests code.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

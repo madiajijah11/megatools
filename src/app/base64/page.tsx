@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Base64Client from "./Base64Client";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Base64 Encode/Decode — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Base64 Encode/Decode",
-  url: "https://megatools-tau.vercel.app/base64",
+  url: `${SITE_URL}/base64`,
   description: "Encode text to Base64 or decode Base64 back to readable text.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

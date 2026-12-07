@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HtmlToJsxClient from "./HtmlToJsxClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HTML / SVG to JSX Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HTML / SVG to JSX Converter",
-  url: "https://megatools-tau.vercel.app/html-to-jsx",
+  url: `${SITE_URL}/html-to-jsx`,
   description: "Convert raw HTML and SVG into React and Next.js compatible JSX with camelCase attributes and style objects.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

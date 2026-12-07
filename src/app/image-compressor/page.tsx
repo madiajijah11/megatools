@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ImageClient from "./ImageClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Compressor — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Image Compressor",
-  url: "https://megatools-tau.vercel.app/image-compressor",
+  url: `${SITE_URL}/image-compressor`,
   description: "Compress images right in your browser. No uploads, no servers.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

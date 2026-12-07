@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PdfSplitClient from "./PdfSplitClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Split PDF — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Split PDF",
-  url: "https://megatools-tau.vercel.app/pdf-split",
+  url: `${SITE_URL}/pdf-split`,
   description: "Extract specific pages or page ranges from a PDF document.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AudioTrimmerClient from "./AudioTrimmerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Audio Trimmer & Cutter (WAV, MP3, OGG Waveform Cutter) — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Audio Trimmer & WAV Cutter — MegaTools",
     description: "Free in-browser audio waveform cutter and trimmer for WAV, MP3, and OGG.",
-    url: "https://megatools-tau.vercel.app/audio-trimmer",
+    url: `${SITE_URL}/audio-trimmer`,
     type: "website",
   },
 };
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Audio Trimmer & Cutter",
-  url: "https://megatools-tau.vercel.app/audio-trimmer",
+  url: `${SITE_URL}/audio-trimmer`,
   description: "Trim and cut audio files (WAV, MP3, OGG) with an interactive waveform generator.",
   applicationCategory: "MultimediaApplication",
   operatingSystem: "Any",

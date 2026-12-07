@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import TimestampConverterClient from "./TimestampConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Timestamp Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Timestamp Converter",
-  url: "https://megatools-tau.vercel.app/timestamp-converter",
+  url: `${SITE_URL}/timestamp-converter`,
   description: "Convert Unix timestamps to dates and back, with relative time and live epoch.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

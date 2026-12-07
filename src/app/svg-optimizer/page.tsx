@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SvgOptimizerClient from "./SvgOptimizerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "SVG Optimizer & Cleaner — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SVG Optimizer & Cleaner",
-  url: "https://megatools-tau.vercel.app/svg-optimizer",
+  url: `${SITE_URL}/svg-optimizer`,
   description: "Clean and minify SVG vector files by stripping editor metadata, comments, and unused attributes.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

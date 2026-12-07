@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ImageToPdfClient from "./ImageToPdfClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image to PDF — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Image to PDF",
-  url: "https://megatools-tau.vercel.app/image-to-pdf",
+  url: `${SITE_URL}/image-to-pdf`,
   description: "Convert photos and images (PNG, JPG, WebP) into a multi-page PDF document.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

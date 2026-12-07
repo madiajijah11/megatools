@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import RagChunkerClient from "./RagChunkerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "RAG Document Chunker & Overlap Visualizer — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "RAG Document Chunker & Overlap Visualizer",
-  url: "https://megatools-tau.vercel.app/rag-chunker",
+  url: `${SITE_URL}/rag-chunker`,
   description: "Partition documents into optimized semantic chunks with configurable size, overlap, and vector database export.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

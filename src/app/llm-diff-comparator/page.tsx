@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import LlmDiffComparatorClient from "./LlmDiffComparatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "LLM Output Diff & Hallucination Spotter — MegaTools",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     title: "LLM Output Diff & Hallucination Spotter — MegaTools",
     description:
       "Spot hallucinations and compare LLM responses side-by-side with word-level diff and numerical consistency checks.",
-    url: "https://megatools-tau.vercel.app/llm-diff-comparator",
+    url: `${SITE_URL}/llm-diff-comparator`,
     type: "website",
   },
 };
@@ -32,7 +33,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "LLM Output Diff & Hallucination Spotter",
-  url: "https://megatools-tau.vercel.app/llm-diff-comparator",
+  url: `${SITE_URL}/llm-diff-comparator`,
   description: "Compare AI model outputs side-by-side with word-level diff, numerical discrepancy analysis, and hallucination detection.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

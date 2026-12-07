@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import YamlJsonClient from "./YamlJsonClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "YAML ↔ JSON Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "YAML ↔ JSON Converter",
-  url: "https://megatools-tau.vercel.app/yaml-json",
+  url: `${SITE_URL}/yaml-json`,
   description: "Convert between YAML and JSON formats with live validation and line-number error reporting.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

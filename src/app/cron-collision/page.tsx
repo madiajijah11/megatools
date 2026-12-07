@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CronCollisionClient from "./CronCollisionClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Distributed Cron Collision & Thundering Herd Analyzer — MegaTools",
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
     title: "Distributed Cron Collision & Thundering Herd Analyzer — MegaTools",
     description:
       "Detect overlapping cron jobs causing database bottlenecks and server spikes. Visual 24-hour concurrency heatmaps and 1-click schedule de-collision optimizer.",
-    url: "https://megatools-tau.vercel.app/cron-collision",
+    url: `${SITE_URL}/cron-collision`,
     type: "website",
   },
 };
@@ -33,7 +34,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Distributed Cron Collision & Thundering Herd Analyzer",
-  url: "https://megatools-tau.vercel.app/cron-collision",
+  url: `${SITE_URL}/cron-collision`,
   description:
     "Free client-side DevOps analyzer to detect schedule collisions, thundering herd spikes, and concurrency bottlenecks across multi-job crontabs and Kubernetes CronJobs.",
   applicationCategory: "DeveloperApplication",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import MerkleTreeGeneratorClient from "./MerkleTreeGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Merkle Tree Root & Airdrop Proof Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Merkle Tree Root & Proof Builder",
-  url: "https://megatools-tau.vercel.app/merkle-tree-generator",
+  url: `${SITE_URL}/merkle-tree-generator`,
   description: "Generate cryptographic Merkle roots and OpenZeppelin-compatible verification proofs for airdrops and whitelists.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

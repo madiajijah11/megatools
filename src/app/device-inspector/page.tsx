@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import DeviceInspectorClient from "./DeviceInspectorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Browser & Device Inspector (Client Specs) — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Browser & Device Inspector",
-  url: "https://megatools-tau.vercel.app/device-inspector",
+  url: `${SITE_URL}/device-inspector`,
   description: "Inspect browser hardware concurrency, GPU WebGL renderer, display DPI, network status, and battery level.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

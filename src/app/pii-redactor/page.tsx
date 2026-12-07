@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PiiRedactorClient from "./PiiRedactorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "AI Prompt PII Redactor & Secret Masker — MegaTools",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     title: "AI Prompt PII Redactor & Secret Masker — MegaTools",
     description:
       "Detect and mask confidential PII, API tokens, and credentials in prompts before feeding them to AI models. Reversibly unmask AI responses locally in your browser.",
-    url: "https://megatools-tau.vercel.app/pii-redactor",
+    url: `${SITE_URL}/pii-redactor`,
     type: "website",
   },
 };
@@ -34,7 +35,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "AI Prompt PII Redactor & Secret Masker",
-  url: "https://megatools-tau.vercel.app/pii-redactor",
+  url: `${SITE_URL}/pii-redactor`,
   description:
     "100% client-side privacy tool to scrub confidential personal data, Indonesian NIK/NPWP, credit cards, and API secrets from LLM prompts with reversible de-anonymizer support.",
   applicationCategory: "SecurityApplication",

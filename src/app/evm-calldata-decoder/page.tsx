@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import EvmCalldataDecoderClient from "./EvmCalldataDecoderClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "EVM Calldata Decoder & ABI Inspector — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "EVM Calldata Decoder & ABI Inspector — MegaTools",
     description: "Decode and inspect Ethereum smart contract transaction calldata offline with zero RPC leaks.",
-    url: "https://megatools-tau.vercel.app/evm-calldata-decoder",
+    url: `${SITE_URL}/evm-calldata-decoder`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "EVM Calldata Decoder & ABI Inspector",
-  url: "https://megatools-tau.vercel.app/evm-calldata-decoder",
+  url: `${SITE_URL}/evm-calldata-decoder`,
   description: "Decode raw Ethereum & EVM transaction calldata hex into human-readable parameters and 32-byte word slices.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

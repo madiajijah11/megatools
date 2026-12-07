@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ImageConverterClient from "./ImageConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Image Converter",
-  url: "https://megatools-tau.vercel.app/image-converter",
+  url: `${SITE_URL}/image-converter`,
   description: "Convert image files between PNG, JPG, and WebP formats with quality control.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

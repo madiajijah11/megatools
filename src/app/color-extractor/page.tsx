@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ColorExtractorClient from "./ColorExtractorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Color Palette Extractor — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Image Color Palette Extractor",
-  url: "https://megatools-tau.vercel.app/color-extractor",
+  url: `${SITE_URL}/color-extractor`,
   description: "Extract dominant color palettes, HEX/RGB/HSL values, and CSS theme variables from any image.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

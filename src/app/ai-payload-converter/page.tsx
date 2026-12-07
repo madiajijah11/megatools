@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AiPayloadConverterClient from "./AiPayloadConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Universal AI Payload & Multi-Provider SDK Exporter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Universal AI Payload & SDK Exporter",
-  url: "https://megatools-tau.vercel.app/ai-payload-converter",
+  url: `${SITE_URL}/ai-payload-converter`,
   description: "Convert system prompts and parameters into official JSON payloads for OpenAI, Claude, Gemini, and Ollama.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

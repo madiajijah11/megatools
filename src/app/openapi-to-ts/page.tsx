@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import OpenapiToTsClient from "./OpenapiToTsClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "OpenAPI to TypeScript & Zod — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "OpenAPI to TypeScript & Zod — MegaTools",
     description: "Free client-side openapi to typescript & zod tool.",
-    url: "https://megatools-tau.vercel.app/openapi-to-ts",
+    url: `${SITE_URL}/openapi-to-ts`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "OpenAPI to TypeScript & Zod",
-  url: "https://megatools-tau.vercel.app/openapi-to-ts",
+  url: `${SITE_URL}/openapi-to-ts`,
   description: "Generate TypeScript interfaces or Zod schemas from OpenAPI component definitions entirely in your browser.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

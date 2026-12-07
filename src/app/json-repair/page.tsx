@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JsonRepairClient from "./JsonRepairClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "LLM JSON Repair & Auto-Fixer — MegaTools",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "LLM JSON Repair & Auto-Fixer — MegaTools",
     description: "Fix malformed and truncated JSON output from AI models in your browser with zero data leakage.",
-    url: "https://megatools-tau.vercel.app/json-repair",
+    url: `${SITE_URL}/json-repair`,
     type: "website",
   },
 };
@@ -31,7 +32,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "LLM JSON Repair & Auto-Fixer",
-  url: "https://megatools-tau.vercel.app/json-repair",
+  url: `${SITE_URL}/json-repair`,
   description: "Auto-fix broken, truncated, and malformed JSON from AI prompts. Fixes quotes, trailing commas, and brackets in-browser.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

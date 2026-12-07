@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PortLookupClient from "./PortLookupClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Common Ports Reference — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Common Ports Reference",
-  url: "https://megatools-tau.vercel.app/port-lookup",
+  url: `${SITE_URL}/port-lookup`,
   description: "Database of standard & security-sensitive TCP/UDP ports with service info and vulnerability risk notes.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

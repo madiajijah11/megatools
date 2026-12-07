@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ChmodCalculatorClient from "./ChmodCalculatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Chmod Calculator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Chmod Calculator",
-  url: "https://megatools-tau.vercel.app/chmod-calculator",
+  url: `${SITE_URL}/chmod-calculator`,
   description: "Compute file permissions from checkboxes or octal. Symbolic and numeric output.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -11,6 +11,7 @@ import CopyButton from "@/components/CopyButton";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import { SITE_URL } from "@/lib/site";
 
 const SUPPORT_ADDRESSES = [
   { chain: "BTC", address: "bc1q3aej7x9wlvl54syt4qm48xcdn6zqa64cm6dwj6" },
@@ -35,7 +36,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://megatools-tau.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: "MegaTools — Free Online Tools for Everyone",
   description:
     "Free, fast, privacy-first online tools. QR Generator, JSON Formatter, Password Generator, UUID Generator, Base64, Markdown Preview, and more — all in your browser.",
@@ -101,7 +102,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "WebApplication",
               name: "MegaTools",
-              url: "https://megatools-tau.vercel.app",
+              url: SITE_URL,
               description:
                 "Free online tools: QR generator, JSON formatter, password generator, and more. Privacy-first, runs in your browser.",
               applicationCategory: "UtilityApplication",

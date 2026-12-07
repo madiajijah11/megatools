@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SvgConverterClient from "./SvgConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "SVG to PNG / JPG / WebP Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SVG to PNG / JPG / WebP Converter",
-  url: "https://megatools-tau.vercel.app/svg-converter",
+  url: `${SITE_URL}/svg-converter`,
   description: "Convert and upscale SVG vector files to PNG, JPG, and WebP at 1x, 2x, 4x resolutions.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

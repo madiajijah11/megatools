@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Base58ConverterClient from "./Base58ConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Base58, Base32 & Base85 Multi-Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Base58, Base32 & Base85 Multi-Converter",
-  url: "https://megatools-tau.vercel.app/base58-converter",
+  url: `${SITE_URL}/base58-converter`,
   description: "Encode and decode text and hex strings using Base58 (Bitcoin / IPFS), Base32 (RFC 4648), and Z85 algorithms.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

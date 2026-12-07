@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import EthUnitConverterClient from "./EthUnitConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Ethereum Unit Converter & Gas Fee Calculator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Ethereum Unit & Gas Fee Calculator",
-  url: "https://megatools-tau.vercel.app/eth-unit-converter",
+  url: `${SITE_URL}/eth-unit-converter`,
   description: "Convert high-precision values between Wei, Gwei, Finney, and Ether with EIP-1559 gas fee estimation.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

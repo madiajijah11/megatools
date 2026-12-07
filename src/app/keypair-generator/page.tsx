@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import KeypairGeneratorClient from "./KeypairGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "RSA & ECDSA Key Pair Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "RSA & ECDSA Key Pair Generator",
-  url: "https://megatools-tau.vercel.app/keypair-generator",
+  url: `${SITE_URL}/keypair-generator`,
   description: "Generate asymmetric encryption & signing key pairs in standard PEM format (PKCS#8 / SPKI).",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

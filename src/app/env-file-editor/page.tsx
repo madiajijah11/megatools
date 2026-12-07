@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import EnvFileEditorClient from "./EnvFileEditorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Environment File Editor & Sanitizer — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Environment File Editor & Sanitizer — MegaTools",
     description: "Free client-side environment file editor & sanitizer tool.",
-    url: "https://megatools-tau.vercel.app/env-file-editor",
+    url: `${SITE_URL}/env-file-editor`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Environment File Editor & Sanitizer",
-  url: "https://megatools-tau.vercel.app/env-file-editor",
+  url: `${SITE_URL}/env-file-editor`,
   description: "Inspect, sanitize, and export .env variables locally without sending secrets anywhere.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JsonlAnalyzerClient from "./JsonlAnalyzerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "JSONL Analyzer & Schema Inspector — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "JSONL Analyzer & Schema Inspector — MegaTools",
     description: "Free client-side jsonl analyzer & schema inspector tool.",
-    url: "https://megatools-tau.vercel.app/jsonl-analyzer",
+    url: `${SITE_URL}/jsonl-analyzer`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "JSONL Analyzer & Schema Inspector",
-  url: "https://megatools-tau.vercel.app/jsonl-analyzer",
+  url: `${SITE_URL}/jsonl-analyzer`,
   description: "Inspect JSON Lines validity, field coverage, and clean valid output in-browser.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

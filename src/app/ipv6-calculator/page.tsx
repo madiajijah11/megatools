@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Ipv6CalculatorClient from "./Ipv6CalculatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "IPv6 & Subnet Calculator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "IPv6 & Subnet Calculator",
-  url: "https://megatools-tau.vercel.app/ipv6-calculator",
+  url: `${SITE_URL}/ipv6-calculator`,
   description: "Calculate IPv6 subnets, expand/compress addresses, compute reverse DNS ip6.arpa, and inspect address scopes.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

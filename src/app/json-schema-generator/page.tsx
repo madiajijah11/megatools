@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JsonSchemaGeneratorClient from "./JsonSchemaGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "JSON to JSON Schema Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "JSON to JSON Schema Generator",
-  url: "https://megatools-tau.vercel.app/json-schema-generator",
+  url: `${SITE_URL}/json-schema-generator`,
   description: "Instantly generate Draft-07 and 2020-12 JSON Schema validation schemas from JSON sample data.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

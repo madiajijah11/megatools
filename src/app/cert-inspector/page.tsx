@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CertInspectorClient from "./CertInspectorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "SSL / X.509 Certificate Inspector — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SSL / X.509 Certificate Inspector",
-  url: "https://megatools-tau.vercel.app/cert-inspector",
+  url: `${SITE_URL}/cert-inspector`,
   description: "Parse and inspect X.509 certificates and CSRs (PEM format) locally without sending keys anywhere.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

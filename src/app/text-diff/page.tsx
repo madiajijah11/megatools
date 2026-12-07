@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import DiffClient from "./DiffClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Text Diff Checker — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Text Diff Checker",
-  url: "https://megatools-tau.vercel.app/text-diff",
+  url: `${SITE_URL}/text-diff`,
   description: "Compare two texts and see the differences highlighted line by line.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

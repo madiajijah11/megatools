@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import TextTransformerClient from "./TextTransformerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Text Transformer — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Text Transformer",
-  url: "https://megatools-tau.vercel.app/text-transformer",
+  url: `${SITE_URL}/text-transformer`,
   description: "Convert text case (camel, snake, kebab...) and encode/decode HTML entities.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

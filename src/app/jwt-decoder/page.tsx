@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JwtDecoderClient from "./JwtDecoderClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "JWT Decoder — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "JWT Decoder",
-  url: "https://megatools-tau.vercel.app/jwt-decoder",
+  url: `${SITE_URL}/jwt-decoder`,
   description: "Decode JWT header and payload, inspect claims, and check expiry — locally.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

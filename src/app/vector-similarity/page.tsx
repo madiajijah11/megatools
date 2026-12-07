@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import VectorSimilarityClient from "./VectorSimilarityClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Vector Cosine Similarity & Distance Calculator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Vector Cosine Similarity & Distance Engine",
-  url: "https://megatools-tau.vercel.app/vector-similarity",
+  url: `${SITE_URL}/vector-similarity`,
   description: "Calculate Cosine Similarity, Dot Product, Euclidean (L2), and Manhattan (L1) metrics for AI embeddings.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

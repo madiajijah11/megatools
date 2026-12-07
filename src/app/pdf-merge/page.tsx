@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PdfMergeClient from "./PdfMergeClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Merge PDF — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Merge PDF",
-  url: "https://megatools-tau.vercel.app/pdf-merge",
+  url: `${SITE_URL}/pdf-merge`,
   description: "Combine multiple PDF documents into a single file in your browser.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

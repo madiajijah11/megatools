@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CsvJsonClient from "./CsvJsonClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "CSV ↔ JSON Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "CSV ↔ JSON Converter",
-  url: "https://megatools-tau.vercel.app/csv-json",
+  url: `${SITE_URL}/csv-json`,
   description: "Bidirectional converter between CSV tables and JSON arrays with auto-delimiter detection.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import TotpGeneratorClient from "./TotpGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "TOTP 2FA Authenticator Simulator & Secret Tester — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "TOTP 2FA Authenticator Simulator",
-  url: "https://megatools-tau.vercel.app/totp-generator",
+  url: `${SITE_URL}/totp-generator`,
   description: "Generate standard 6-digit Time-Based One-Time Passwords (RFC 6238) from Base32 secret keys or otpauth:// URIs.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

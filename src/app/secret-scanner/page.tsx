@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SecretScannerClient from "./SecretScannerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Secret & API Key Leak Scanner — MegaTools",
@@ -31,7 +32,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Secret & API Key Leak Scanner",
-  url: "https://megatools-tau.vercel.app/secret-scanner",
+  url: `${SITE_URL}/secret-scanner`,
   description: "Detect leaked API keys, tokens, database credentials, and high-entropy secrets client-side with 1-click auto-masking.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import UUIDClient from "./UUIDClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "UUID Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "UUID Generator",
-  url: "https://megatools-tau.vercel.app/uuid-generator",
+  url: `${SITE_URL}/uuid-generator`,
   description: "Generate UUID v4 identifiers instantly. One click to copy.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

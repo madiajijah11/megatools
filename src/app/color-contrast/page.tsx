@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ColorContrastClient from "./ColorContrastClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Color Contrast & Palette Checker — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Color Contrast & Palette",
-  url: "https://megatools-tau.vercel.app/color-contrast",
+  url: `${SITE_URL}/color-contrast`,
   description: "WCAG 2.1 contrast ratio checker (AA/AAA compliance) with instant HEX, RGB, HSL, and OKLCH conversions.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SqlFormatterClient from "./SqlFormatterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "SQL Formatter & Beautifier (PostgreSQL, MySQL, SQLite) — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SQL Formatter & Beautifier — MegaTools",
     description: "Free in-browser PostgreSQL, MySQL, and SQLite beautifier.",
-    url: "https://megatools-tau.vercel.app/sql-formatter",
+    url: `${SITE_URL}/sql-formatter`,
     type: "website",
   },
 };
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SQL Formatter & Beautifier",
-  url: "https://megatools-tau.vercel.app/sql-formatter",
+  url: `${SITE_URL}/sql-formatter`,
   description: "Client-side SQL formatting and beautifying tool for PostgreSQL, MySQL, and SQLite.",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",

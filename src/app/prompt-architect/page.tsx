@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PromptArchitectClient from "./PromptArchitectClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Structured System Prompt Architect — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Structured System Prompt Architect",
-  url: "https://megatools-tau.vercel.app/prompt-architect",
+  url: `${SITE_URL}/prompt-architect`,
   description: "Engineer production-grade, anti-hallucination XML/Markdown system prompts with role constraints and few-shot examples.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

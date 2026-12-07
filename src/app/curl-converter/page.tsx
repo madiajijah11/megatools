@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CurlConverterClient from "./CurlConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "cURL to Code Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "cURL to Code Converter",
-  url: "https://megatools-tau.vercel.app/curl-converter",
+  url: `${SITE_URL}/curl-converter`,
   description: "Convert cURL commands into JavaScript fetch, Python requests, Axios, and Go code.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

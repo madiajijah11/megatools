@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ImageCropperClient from "./ImageCropperClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Cropper & Resizer — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Image Cropper & Resizer — MegaTools",
     description: "Free client-side image cropper & resizer tool.",
-    url: "https://megatools-tau.vercel.app/image-cropper",
+    url: `${SITE_URL}/image-cropper`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Image Cropper & Resizer",
-  url: "https://megatools-tau.vercel.app/image-cropper",
+  url: `${SITE_URL}/image-cropper`,
   description: "Resize, rotate, and export images locally using the browser Canvas API.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JsonToCsvClient from "./JsonToCsvClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "JSON to CSV / TSV Converter & Table Exporter — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     title: "JSON to CSV / TSV Converter & Table Exporter — MegaTools",
     description:
       "Transform JSON arrays and nested structures into CSV and TSV spreadsheets client-side with zero data leakage.",
-    url: "https://megatools-tau.vercel.app/json-to-csv",
+    url: `${SITE_URL}/json-to-csv`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "JSON to CSV / TSV Converter & Table Exporter",
-  url: "https://megatools-tau.vercel.app/json-to-csv",
+  url: `${SITE_URL}/json-to-csv`,
   description: "Convert JSON arrays and nested structures into clean CSV, TSV, or interactive data grids with automatic key flattening.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PromptFuzzerClient from "./PromptFuzzerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Prompt Injection & LLM Guardrail Fuzzer — MegaTools",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     title: "Prompt Injection & LLM Guardrail Fuzzer — MegaTools",
     description:
       "Audit and stress-test your AI system prompts against prompt injections, DAN jailbreaks, delimiter bypasses, and data exfiltration. Generate 1-click fortified prompts.",
-    url: "https://megatools-tau.vercel.app/prompt-fuzzer",
+    url: `${SITE_URL}/prompt-fuzzer`,
     type: "website",
   },
 };
@@ -34,7 +35,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Prompt Injection & LLM Guardrail Fuzzer",
-  url: "https://megatools-tau.vercel.app/prompt-fuzzer",
+  url: `${SITE_URL}/prompt-fuzzer`,
   description:
     "Free client-side security scanner and fuzzer for LLM system prompts. Audit resilience against prompt injection, jailbreaks, data leaks, and automatically generate hardened guardrail prompts.",
   applicationCategory: "SecurityApplication",

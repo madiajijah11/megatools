@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PwnedCheckerClient from "./PwnedCheckerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Pwned Password & Data Breach Checker — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Pwned Password & Data Breach Checker",
-  url: "https://megatools-tau.vercel.app/pwned-checker",
+  url: `${SITE_URL}/pwned-checker`,
   description: "Check if your password has been exposed in billions of leaked records using mathematical k-Anonymity privacy.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PdfMetadataEditorClient from "./PdfMetadataEditorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "PDF Metadata Editor & Sanitizer — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "PDF Metadata Editor & Sanitizer — MegaTools",
     description: "Inspect, edit, or purge confidential metadata from PDF documents 100% client-side.",
-    url: "https://megatools-tau.vercel.app/pdf-metadata-editor",
+    url: `${SITE_URL}/pdf-metadata-editor`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "PDF Metadata Editor & Sanitizer",
-  url: "https://megatools-tau.vercel.app/pdf-metadata-editor",
+  url: `${SITE_URL}/pdf-metadata-editor`,
   description: "Inspect, modify, or 1-click strip all metadata (Title, Author, Subject, Creator) from PDF files in browser RAM.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

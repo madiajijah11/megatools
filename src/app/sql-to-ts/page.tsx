@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SqlToTsClient from "./SqlToTsClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "SQL DDL to TypeScript & Zod Schema — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SQL DDL to TypeScript & Zod Schema — MegaTools",
     description: "Generate clean TypeScript interfaces and Zod validation schemas from SQL CREATE TABLE statements offline.",
-    url: "https://megatools-tau.vercel.app/sql-to-ts",
+    url: `${SITE_URL}/sql-to-ts`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SQL DDL to TypeScript & Zod Schema",
-  url: "https://megatools-tau.vercel.app/sql-to-ts",
+  url: `${SITE_URL}/sql-to-ts`,
   description: "Convert SQL CREATE TABLE statements (PostgreSQL, MySQL, SQLite) into TypeScript interfaces, types, and Zod schemas.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

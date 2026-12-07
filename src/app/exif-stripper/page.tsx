@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ExifStripperClient from "./ExifStripperClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "EXIF & Metadata Stripper — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "EXIF & Metadata Stripper",
-  url: "https://megatools-tau.vercel.app/exif-stripper",
+  url: `${SITE_URL}/exif-stripper`,
   description: "Remove GPS coordinates, camera models, and private metadata from photos.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

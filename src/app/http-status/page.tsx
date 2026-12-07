@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HttpStatusClient from "./HttpStatusClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HTTP Status Codes & Headers Explorer (1xx-5xx RFC Guide) — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "HTTP Status Codes & Headers Explorer — MegaTools",
     description: "Instant searchable directory of all HTTP status codes (1xx-5xx) and RFC headers.",
-    url: "https://megatools-tau.vercel.app/http-status",
+    url: `${SITE_URL}/http-status`,
     type: "website",
   },
 };
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HTTP Status Codes Explorer",
-  url: "https://megatools-tau.vercel.app/http-status",
+  url: `${SITE_URL}/http-status`,
   description: "Search and inspect HTTP status codes and headers with RFC references.",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import QrScannerClient from "./QrScannerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "QR Scanner — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "QR Scanner",
-  url: "https://megatools-tau.vercel.app/qr-scanner",
+  url: `${SITE_URL}/qr-scanner`,
   description: "Decode QR codes from image files right in your browser. No uploads.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import DnsLookupClient from "./DnsLookupClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "DNS over HTTPS (DoH) Lookup & Records Inspector — MegaTools",
@@ -31,7 +32,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "DNS over HTTPS (DoH) Lookup & Records Inspector",
-  url: "https://megatools-tau.vercel.app/dns-lookup",
+  url: `${SITE_URL}/dns-lookup`,
   description: "Query A, AAAA, MX, TXT, CNAME, NS, and SOA records directly from Cloudflare and Google DoH resolvers.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

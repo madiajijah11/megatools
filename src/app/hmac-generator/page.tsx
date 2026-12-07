@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HmacGeneratorClient from "./HmacGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HMAC Hash & Webhook Signature Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HMAC Hash & Signature Generator",
-  url: "https://megatools-tau.vercel.app/hmac-generator",
+  url: `${SITE_URL}/hmac-generator`,
   description: "Compute keyed-hash message authentication codes (HMAC) client-side for API auth & webhook verification.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

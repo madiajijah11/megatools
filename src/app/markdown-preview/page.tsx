@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import MarkdownClient from "./MarkdownClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Markdown Preview — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Markdown Preview",
-  url: "https://megatools-tau.vercel.app/markdown-preview",
+  url: `${SITE_URL}/markdown-preview`,
   description: "Write Markdown and see the rendered HTML preview side by side. Supports both .md and .mdx formats.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

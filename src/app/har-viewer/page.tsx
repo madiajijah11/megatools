@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HarViewerClient from "./HarViewerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HAR File Viewer & Network Waterfall Analyzer — MegaTools",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     title: "HAR File Viewer & Network Waterfall Analyzer — MegaTools",
     description:
       "Inspect network waterfall timelines, TTFB, and request headers from HTTP Archive (.har) files in your browser with zero data leakage.",
-    url: "https://megatools-tau.vercel.app/har-viewer",
+    url: `${SITE_URL}/har-viewer`,
     type: "website",
   },
 };
@@ -31,7 +32,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HAR File Viewer & Network Waterfall Analyzer",
-  url: "https://megatools-tau.vercel.app/har-viewer",
+  url: `${SITE_URL}/har-viewer`,
   description: "Inspect HTTP Archive (.har) logs with visual waterfall timelines, TTFB metrics, SSL/DNS timings, and request headers.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

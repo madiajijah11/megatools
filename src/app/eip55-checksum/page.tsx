@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Eip55ChecksumClient from "./Eip55ChecksumClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "EIP-55 Ethereum Address Checksum & Validator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "EIP-55 Ethereum Address Checksum & Validator",
-  url: "https://megatools-tau.vercel.app/eip55-checksum",
+  url: `${SITE_URL}/eip55-checksum`,
   description: "Verify EVM wallet addresses and encode lowercase strings to official EIP-55 mixed-case checksum format.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

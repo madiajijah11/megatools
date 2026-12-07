@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GraphqlFormatterClient from "./GraphqlFormatterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "GraphQL Query Beautifier & AST Inspector — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     title: "GraphQL Query Beautifier & AST Inspector — MegaTools",
     description:
       "Format and inspect GraphQL queries, mutations, and fragments client-side with zero data leakage.",
-    url: "https://megatools-tau.vercel.app/graphql-formatter",
+    url: `${SITE_URL}/graphql-formatter`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "GraphQL Query Beautifier & AST Inspector",
-  url: "https://megatools-tau.vercel.app/graphql-formatter",
+  url: `${SITE_URL}/graphql-formatter`,
   description: "Format, prettify, minify, and extract variables or operation AST metrics from GraphQL queries and mutations.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

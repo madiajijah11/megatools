@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ClipPathGeneratorClient from "./ClipPathGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "CSS Clip-Path & Polygon Shape Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "CSS Clip-Path & Polygon Shape Generator",
-  url: "https://megatools-tau.vercel.app/clip-path-generator",
+  url: `${SITE_URL}/clip-path-generator`,
   description: "Interactive visual drag-and-drop CSS clip-path polygon generator with presets for hexagons, stars, and chevrons.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

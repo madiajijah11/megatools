@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AspectRatioCalculatorClient from "./AspectRatioCalculatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Aspect Ratio & Resolution Calculator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Aspect Ratio & Resolution Calculator",
-  url: "https://megatools-tau.vercel.app/aspect-ratio-calculator",
+  url: `${SITE_URL}/aspect-ratio-calculator`,
   description: "Calculate aspect ratios (16:9, 4:3, 21:9), scale pixel dimensions proportionally, and find GCD reductions.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

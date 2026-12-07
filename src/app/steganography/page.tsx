@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SteganographyClient from "./SteganographyClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Image Steganography — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Image Steganography",
-  url: "https://megatools-tau.vercel.app/steganography",
+  url: `${SITE_URL}/steganography`,
   description: "Hide secret encrypted text inside image pixels using LSB encoding, or extract it.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

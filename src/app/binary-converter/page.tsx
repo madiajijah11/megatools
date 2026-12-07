@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import BinaryConverterClient from "./BinaryConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Binary & Base Converter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Binary & Base Converter",
-  url: "https://megatools-tau.vercel.app/binary-converter",
+  url: `${SITE_URL}/binary-converter`,
   description: "Convert text and numbers between Binary, Hex, Base32, Base58 (Bitcoin/Solana), and Decimal.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SecurityHeadersClient from "./SecurityHeadersClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Security Headers Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Security Headers Generator",
-  url: "https://megatools-tau.vercel.app/security-headers",
+  url: `${SITE_URL}/security-headers`,
   description: "Generate hardened HTTP security headers (CSP, HSTS, CORS, X-Frame-Options) for Nginx, Vercel, Apache.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

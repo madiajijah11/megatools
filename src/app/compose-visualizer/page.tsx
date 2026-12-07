@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ComposeVisualizerClient from "./ComposeVisualizerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Docker Compose Visualizer & Security Linter — MegaTools",
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     title: "Docker Compose Visualizer & Security Linter — MegaTools",
     description:
       "Interactive Docker Compose topology visualizer, security vulnerability scanner, and 1-click production YAML hardening engine.",
-    url: "https://megatools-tau.vercel.app/compose-visualizer",
+    url: `${SITE_URL}/compose-visualizer`,
     type: "website",
   },
 };
@@ -34,7 +35,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Docker Compose Visualizer & Security Linter",
-  url: "https://megatools-tau.vercel.app/compose-visualizer",
+  url: `${SITE_URL}/compose-visualizer`,
   description:
     "Free in-browser Docker Compose visualizer and security linter. Detect root users, wildcard port bindings, privileged containers, missing resource limits, and auto-generate hardened compose files and Mermaid diagrams.",
   applicationCategory: "DeveloperApplication",

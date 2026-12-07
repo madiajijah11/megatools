@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SolanaConverterClient from "./SolanaConverterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Solana SOL & Lamports Converter + Address Inspector — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Solana SOL / Lamports Converter & Inspector",
-  url: "https://megatools-tau.vercel.app/solana-converter",
+  url: `${SITE_URL}/solana-converter`,
   description: "Convert between SOL and Lamports ($10^9$), calculate account rent fees, and decode Ed25519 public keys.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

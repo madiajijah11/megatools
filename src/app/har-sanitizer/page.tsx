@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HarSanitizerClient from "./HarSanitizerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HAR File Sanitizer & Credential Stripper — MegaTools",
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     title: "HAR File Sanitizer & Credential Stripper — MegaTools",
     description:
       "Sanitize HTTP Archive (.har) files locally in your browser before sharing with support or vendors. Strip cookies, tokens, and credentials privately.",
-    url: "https://megatools-tau.vercel.app/har-sanitizer",
+    url: `${SITE_URL}/har-sanitizer`,
     type: "website",
   },
 };
@@ -32,7 +33,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HAR File Sanitizer & Credential Stripper",
-  url: "https://megatools-tau.vercel.app/har-sanitizer",
+  url: `${SITE_URL}/har-sanitizer`,
   description:
     "100% client-side privacy tool to scrub sensitive credentials, cookies, and tokens from HTTP Archive (.har) logs before sharing.",
   applicationCategory: "SecurityApplication",

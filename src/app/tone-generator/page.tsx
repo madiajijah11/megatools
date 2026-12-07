@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ToneGeneratorClient from "./ToneGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Web Audio Tone & Frequency Synthesizer — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Web Audio Tone & Frequency Synthesizer",
-  url: "https://megatools-tau.vercel.app/tone-generator",
+  url: `${SITE_URL}/tone-generator`,
   description: "Generate pure acoustic frequencies (20Hz - 20kHz), binaural beats, and colored noise (white, pink, brown) with a live oscilloscope.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

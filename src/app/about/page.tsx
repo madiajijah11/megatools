@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About MegaTools — Privacy-First Developer Tools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About MegaTools",
     description: "The story and architecture behind MegaTools.",
-    url: "https://megatools-tau.vercel.app/about",
+    url: `${SITE_URL}/about`,
   },
 };
 
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   name: "About MegaTools",
-  url: "https://megatools-tau.vercel.app/about",
+  url: `${SITE_URL}/about`,
   description: "Learn about MegaTools: fast, free, 100% client-side developer and cybersecurity tools.",
 };
 

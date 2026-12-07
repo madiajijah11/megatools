@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JsonToTsClient from "./JsonToTsClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "JSON to TypeScript & Zod Schema — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "JSON to TypeScript & Zod Schema",
-  url: "https://megatools-tau.vercel.app/json-to-ts",
+  url: `${SITE_URL}/json-to-ts`,
   description: "Convert JSON objects into TypeScript interfaces, types, and Zod validation schemas instantly.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

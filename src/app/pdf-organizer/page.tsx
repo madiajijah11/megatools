@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PdfOrganizerClient from "./PdfOrganizerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "PDF Page Rotator & Reorder Grid — MegaTools",
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "PDF Page Rotator & Reorder Grid",
-  url: "https://megatools-tau.vercel.app/pdf-organizer",
+  url: `${SITE_URL}/pdf-organizer`,
   description: "Reorder pages, rotate orientations (90°/180°/270°), and delete unwanted pages visually with in-browser compilation.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

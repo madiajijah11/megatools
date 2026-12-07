@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import WebRTCLeakClient from "./WebRTCLeakClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "WebRTC IP Leak & VPN Shield Tester — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "WebRTC IP Leak & VPN Shield Tester",
-  url: "https://megatools-tau.vercel.app/webrtc-leak",
+  url: `${SITE_URL}/webrtc-leak`,
   description: "Detect if your real public or local IP address leaks through WebRTC STUN requests even while using a VPN or proxy.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

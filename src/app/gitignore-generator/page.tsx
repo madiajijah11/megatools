@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GitignoreGeneratorClient from "./GitignoreGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Gitignore Generator — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Gitignore Generator — MegaTools",
     description: "Free client-side gitignore generator tool.",
-    url: "https://megatools-tau.vercel.app/gitignore-generator",
+    url: `${SITE_URL}/gitignore-generator`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Gitignore Generator",
-  url: "https://megatools-tau.vercel.app/gitignore-generator",
+  url: `${SITE_URL}/gitignore-generator`,
   description: "Compose a project-ready .gitignore from popular language, framework, OS, and editor presets.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

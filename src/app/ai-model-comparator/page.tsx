@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AiModelComparatorClient from "./AiModelComparatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "AI Model Pricing & Context Window Matrix — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "AI Model Pricing & Context Matrix",
-  url: "https://megatools-tau.vercel.app/ai-model-comparator",
+  url: `${SITE_URL}/ai-model-comparator`,
   description: "Real-time cost calculator and specs matrix for 25+ LLM models with models.dev live sync support.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

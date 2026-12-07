@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import StringEscapeClient from "./StringEscapeClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "String & Regex Escaper / Unescaper — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "String & Regex Escaper / Unescaper",
-  url: "https://megatools-tau.vercel.app/string-escape",
+  url: `${SITE_URL}/string-escape`,
   description: "Escape and unescape strings for JSON, JavaScript, SQL, Regular Expressions, Shell, and HTML.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

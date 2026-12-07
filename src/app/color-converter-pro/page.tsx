@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ColorConverterProClient from "./ColorConverterProClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Color Converter & Palette Studio — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Color Converter & Palette Studio — MegaTools",
     description: "Free client-side color converter & palette studio tool.",
-    url: "https://megatools-tau.vercel.app/color-converter-pro",
+    url: `${SITE_URL}/color-converter-pro`,
     type: "website",
   },
 };
@@ -21,7 +22,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Color Converter & Palette Studio",
-  url: "https://megatools-tau.vercel.app/color-converter-pro",
+  url: `${SITE_URL}/color-converter-pro`,
   description: "Convert HEX colors to RGB and HSL, preview swatches, and copy CSS values.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

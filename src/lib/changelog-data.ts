@@ -13,6 +13,20 @@ export interface ChangelogItem {
 
 export const CHANGELOG_ITEMS: ChangelogItem[] = [
   {
+    id: "2026-12-07-single-source-site-url",
+    date: "2026-12-07",
+    title: "Single Source of Truth for Site URL",
+    type: "updated",
+    toolHref: "/robots-generator",
+    toolName: "SEO & Discovery Engine",
+    description: "Consolidated the hardcoded site origin across 120+ tool pages, layout metadata, robots and sitemap into one SITE_URL constant (src/lib/site.ts) driven by NEXT_PUBLIC_SITE_URL.",
+    highlights: [
+      "All canonical, OpenGraph and JSON-LD URLs now resolve from a single constant",
+      "robots.ts and sitemap.ts share the same origin as page metadata, eliminating domain mismatches",
+      "Scaffolding and IndexNow scripts read the same source for new tools",
+    ],
+  },
+  {
     id: "2026-11-06-fix-canonical-urls",
     date: "2026-11-06",
     title: "Fix Canonical & JSON-LD URLs for Web3 Tools",

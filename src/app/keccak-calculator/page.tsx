@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import KeccakCalculatorClient from "./KeccakCalculatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Keccak-256 Hasher & 4-Byte Solidity Selector — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Keccak-256 & 4-Byte Selector Calculator",
-  url: "https://megatools-tau.vercel.app/keccak-calculator",
+  url: `${SITE_URL}/keccak-calculator`,
   description: "Calculate Ethereum Keccak-256 hashes, Solidity 4-byte function selectors, and EVM event topics.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FileChecksumClient from "./FileChecksumClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Large File Hasher & Checksum — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Large File Hasher",
-  url: "https://megatools-tau.vercel.app/file-checksum",
+  url: `${SITE_URL}/file-checksum`,
   description: "Calculate SHA-256, SHA-512, SHA-384, and SHA-1 checksums for large files with chunking.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import DataUrlClient from "./DataUrlClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Base64 Data URL & Asset Embedder — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Base64 Data URL & Asset Embedder",
-  url: "https://megatools-tau.vercel.app/data-url",
+  url: `${SITE_URL}/data-url`,
   description: "Convert images, fonts, SVGs, and files into inline Base64 Data URLs, CSS background snippets, and HTML tags.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

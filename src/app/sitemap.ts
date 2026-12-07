@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
 import { TOOLS } from "@/lib/tool-data";
 import { CHANGELOG_ITEMS } from "@/lib/changelog-data";
+import { SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://megatools-tau.vercel.app";
+  const base = SITE_URL;
 
   // Build map of toolHref -> latest changelog date
   const toolDateMap = new Map<string, string>();

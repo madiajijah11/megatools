@@ -4,6 +4,7 @@ import ToolLayout from "@/components/ToolLayout";
 
 import { useState, useMemo } from "react";
 import CopyButton from "@/components/CopyButton";
+import { SITE_URL } from "@/lib/site";
 
 const SAMPLE_JSON = `{
   "id": 101,
@@ -11,7 +12,7 @@ const SAMPLE_JSON = `{
   "email": "jane.doe@example.com",
   "isActive": true,
   "registeredAt": "2026-08-15T08:30:00Z",
-  "website": "https://megatools-tau.vercel.app",
+  "website": SITE_URL,
   "roles": ["admin", "editor"],
   "profile": {
     "age": 28,

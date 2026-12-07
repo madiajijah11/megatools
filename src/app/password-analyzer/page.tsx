@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PasswordAnalyzerClient from "./PasswordAnalyzerClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Password Entropy & Strength Analyzer — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Password Entropy & Strength Analyzer",
-  url: "https://megatools-tau.vercel.app/password-analyzer",
+  url: `${SITE_URL}/password-analyzer`,
   description: "Evaluate password complexity, Shannon entropy bits, and brute-force cracking resistance.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

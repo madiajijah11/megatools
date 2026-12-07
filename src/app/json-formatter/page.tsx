@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import JSONClient from "./JSONClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "JSON Formatter — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "JSON Formatter",
-  url: "https://megatools-tau.vercel.app/json-formatter",
+  url: `${SITE_URL}/json-formatter`,
   description: "Format, validate, and beautify JSON data with syntax highlighting.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

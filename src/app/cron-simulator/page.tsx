@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CronSimulatorClient from "./CronSimulatorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Crontab Schedule Visualizer & Next 20 Executions Calendar — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     title: "Crontab Schedule Visualizer & Next 20 Executions Calendar — MegaTools",
     description:
       "Visualize crontab schedules, countdown to next trigger, and calculate the next 20 execution timestamps client-side with zero data leakage.",
-    url: "https://megatools-tau.vercel.app/cron-simulator",
+    url: `${SITE_URL}/cron-simulator`,
     type: "website",
   },
 };
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Crontab Schedule Visualizer & Next 20 Executions Calendar",
-  url: "https://megatools-tau.vercel.app/cron-simulator",
+  url: `${SITE_URL}/cron-simulator`,
   description: "Simulate cron schedules, calculate next 20 upcoming execution timestamps in local/UTC time, and visualize active hours heatmap.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

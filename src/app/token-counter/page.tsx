@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import TokenCounterClient from "./TokenCounterClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "LLM Token Counter & API Cost Estimator — MegaTools",
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
     title: "LLM Token Counter & API Cost Estimator — MegaTools",
     description:
       "Estimate prompt tokens and real-time API cost across OpenAI, Anthropic, Google, and DeepSeek models with visual subword tokenization.",
-    url: "https://megatools-tau.vercel.app/token-counter",
+    url: `${SITE_URL}/token-counter`,
     type: "website",
   },
 };
@@ -34,7 +35,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "LLM Token Counter & API Cost Estimator",
-  url: "https://megatools-tau.vercel.app/token-counter",
+  url: `${SITE_URL}/token-counter`,
   description: "Analyze token density, preview subword BPE boundaries, and calculate real-time API inference costs across OpenAI, Claude, Gemini, and DeepSeek.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

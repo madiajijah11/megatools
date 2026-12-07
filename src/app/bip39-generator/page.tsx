@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Bip39GeneratorClient from "./Bip39GeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "BIP-39 Mnemonic Seed Phrase Studio — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "BIP-39 Mnemonic Seed Phrase Studio",
-  url: "https://megatools-tau.vercel.app/bip39-generator",
+  url: `${SITE_URL}/bip39-generator`,
   description: "Generate cryptographically secure 12 & 24-word seed phrases, verify checksums, and derive PBKDF2 512-bit binary seeds.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

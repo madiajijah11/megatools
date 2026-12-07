@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import SriHashGeneratorClient from "./SriHashGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Subresource Integrity (SRI) Hash Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Subresource Integrity (SRI) Hash Generator",
-  url: "https://megatools-tau.vercel.app/sri-hash-generator",
+  url: `${SITE_URL}/sri-hash-generator`,
   description: "Generate W3C Subresource Integrity (SRI) hashes (SHA-384, SHA-256, SHA-512) for CDN scripts and styles.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

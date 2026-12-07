@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ChangelogClient from "./ChangelogClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Changelog & Updates — MegaTools",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "MegaTools Changelog & Updates",
     description: "Latest tools, feature improvements, and releases on MegaTools.",
-    url: "https://megatools-tau.vercel.app/changelog",
+    url: `${SITE_URL}/changelog`,
   },
 };
 
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "MegaTools Changelog & Updates",
-  url: "https://megatools-tau.vercel.app/changelog",
+  url: `${SITE_URL}/changelog`,
   description: "Track newly added tools, major updates, and bug fixes across all browser-based utilities.",
 };
 

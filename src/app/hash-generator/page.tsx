@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HashClient from "./HashClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Hash Generator — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Hash Generator",
-  url: "https://megatools-tau.vercel.app/hash-generator",
+  url: `${SITE_URL}/hash-generator`,
   description: "Compute SHA-1, SHA-256, SHA-384, SHA-512 hashes from text instantly.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

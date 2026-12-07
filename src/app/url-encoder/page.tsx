@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import UrlEncoderClient from "./UrlEncoderClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "URL Encoder/Decoder — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "URL Encoder/Decoder",
-  url: "https://megatools-tau.vercel.app/url-encoder",
+  url: `${SITE_URL}/url-encoder`,
   description: "Encode or decode URLs and query parameters safely. Component or full URI mode.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

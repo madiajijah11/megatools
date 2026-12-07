@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CodeMinifierClient from "./CodeMinifierClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "HTML & CSS Minifier — MegaTools",
@@ -19,7 +20,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "HTML & CSS Minifier",
-  url: "https://megatools-tau.vercel.app/code-minifier",
+  url: `${SITE_URL}/code-minifier`,
   description: "Minify or beautify HTML and CSS code to optimize website load speeds and strip unnecessary bytes.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

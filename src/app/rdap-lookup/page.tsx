@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import RdapLookupClient from "./RdapLookupClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "RDAP Domain & IP Registration Inspector — MegaTools",
@@ -30,7 +31,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "RDAP Domain & IP Registration Inspector",
-  url: "https://megatools-tau.vercel.app/rdap-lookup",
+  url: `${SITE_URL}/rdap-lookup`,
   description: "Query authoritative domain registration, expiration dates, status flags, and IP ownership via ICANN",
   applicationCategory: "UtilityApplication",
   operatingSystem: "All",

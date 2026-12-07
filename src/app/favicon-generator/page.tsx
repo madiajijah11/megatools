@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import FaviconGeneratorClient from "./FaviconGeneratorClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Favicon & PWA App Icon Generator (16x16 to 512x512) — MegaTools",
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Favicon & PWA Icon Generator — MegaTools",
     description: "Free in-browser favicon and web app icon generator with multi-size export.",
-    url: "https://megatools-tau.vercel.app/favicon-generator",
+    url: `${SITE_URL}/favicon-generator`,
     type: "website",
   },
 };
@@ -29,7 +30,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "Favicon & App Icon Generator",
-  url: "https://megatools-tau.vercel.app/favicon-generator",
+  url: `${SITE_URL}/favicon-generator`,
   description: "Generate multi-size favicons and progressive web app icons client-side.",
   applicationCategory: "MultimediaApplication",
   operatingSystem: "Any",
